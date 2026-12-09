@@ -1,5 +1,5 @@
 {
-  "Dateidatum": "2026-12-08",
+  "Dateidatum": "2026-12-09",
   "Tabellenkopf": [
     {
       "Datum": "Datum",
@@ -13,16 +13,6 @@
     }
   ],
   "Versammlungen": [
-    {
-      "Datum": "2026-12-08",
-      "Zeit": "17.00 - 18.00 Uhr",
-      "Thema": "Licht an, Hass aus!",
-      "Ort": "Schloßplatz",
-      "Startpunkt": null,
-      "Teilnehmer": "80",
-      "Veranstalter": "natürliche Person",
-      "Status": "beschieden"
-    },
     {
       "Datum": "2026-12-10",
       "Zeit": "17.00 - 19.00 Uhr",
