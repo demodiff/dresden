@@ -1,5 +1,5 @@
 {
-  "Dateidatum": "2026-12-29",
+  "Dateidatum": "2026-12-30",
   "Tabellenkopf": [
     {
       "Datum": "Datum",
@@ -51,6 +51,16 @@
       "Startpunkt": null,
       "Teilnehmer": "10",
       "Veranstalter": "Activists for the Victims e.V",
+      "Status": "angemeldet"
+    },
+    {
+      "Datum": "2027-01-19",
+      "Zeit": null,
+      "Thema": "Keine Kürzungen in der Eingliederungshilfe und Teilhabe behinderter Menschen! 'Let's fill die Ränge im Sächsischen Landtag!'",
+      "Ort": null,
+      "Startpunkt": null,
+      "Teilnehmer": "100",
+      "Veranstalter": "Zentrum selbstbestimmt Leben in Sachsen e.V.",
       "Status": "angemeldet"
     },
     {
